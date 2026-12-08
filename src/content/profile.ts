@@ -6,6 +6,8 @@ export const profile = {
   email: 'okoliryan50@gmail.com',
   github: 'https://github.com/Okoli-Ryan',
   linkedin: 'https://www.linkedin.com/in/okoliugo',
+  medium: 'https://medium.com/@okoliryan50',
+  mediumFeed: 'https://medium.com/feed/@okoliryan50',
   mainAction: 'Email Ugochukwu',
   title: 'Ugochukwu Okoli: software engineer building React and Node.js projects',
   description:
@@ -27,4 +29,5 @@ export const resumeUrl =
 export const nav: readonly NavLink[] = [
   { label: 'Projects', href: '#projects' },
   { label: 'Work experience', href: '#work-experience' },
+  { label: 'Blog', href: '#blog' },
 ];

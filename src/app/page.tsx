@@ -1,4 +1,5 @@
 import { ShowMore } from '@/components/client/ShowMore';
+import { Blog } from '@/components/sections/Blog';
 import { Hero } from '@/components/sections/Hero';
 import { ProjectSection } from '@/components/sections/ProjectSection';
 import { WatchParty } from '@/components/sections/WatchParty';
@@ -20,6 +21,7 @@ export default function HomePage() {
         <ProjectSection key={project.id} project={project} inverse={i % 2 === 1} extra />
       ))}
       <WorkExperience />
+      <Blog />
     </>
   );
 }

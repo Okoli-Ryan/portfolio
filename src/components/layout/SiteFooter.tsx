@@ -38,6 +38,7 @@ export function SiteFooter() {
               <ul>
                 <li><a href={profile.github} rel="noopener noreferrer" target="_blank">GitHub</a></li>
                 <li><a href={profile.linkedin} rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+                <li><a href={profile.medium} rel="noopener noreferrer" target="_blank">Medium</a></li>
               </ul>
             </div>
           </div>

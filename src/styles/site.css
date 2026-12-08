@@ -46,6 +46,22 @@ a.shot:hover > .il { transform: scale(1.03); }
 }
 @media (max-width: 639px) { html .shot--tall { aspect-ratio: 5 / 3; margin-top: var(--s-4); } }
 
+/* ---------- blog ---------- */
+html .blog__list { list-style: none; margin: 0; padding: 0; row-gap: var(--s-7); }
+.blog__post { display: block; }
+.blog__cover { aspect-ratio: 16 / 9; }
+.blog__cover > .il { object-fit: cover; }
+.blog__post h3 { margin: var(--s-4) 0 var(--s-2); font-size: var(--t-card); }
+a.blog__post:hover .il { transform: scale(1.03); }
+html .blog__all { align-self: flex-start; margin-top: var(--s-7); }
+@media (max-width: 639px) {
+  html .blog__list { row-gap: var(--s-5); }
+  .blog__post { display: grid; grid-template-columns: 112px 1fr; column-gap: var(--s-4); align-content: start; }
+  .blog__cover { grid-row: span 2; aspect-ratio: 16 / 9; align-self: start; }
+  .blog__post h3 { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { a.blog__post:hover .il { transform: none; } }
+
 /* ---------- see more ---------- */
 html:not([data-projects='all']) main > .project--more { display: none; }
 html .show-more { align-self: flex-start; width: fit-content; margin-top: var(--s-6); }
